@@ -1,3 +1,8 @@
+# Selenium Java Test Automation Practice
+Author: MD Alim — QA Automation Engineer
+LinkedIn: https://www.linkedin.com/in/md-alim/
+Status: Framework design documentation. Source code will be pushed in a scheduled upgrade; structure and tools below describe the framework design.
+---
 
 # Selenium Test Automation Framework
 
